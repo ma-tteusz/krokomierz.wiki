@@ -1,1 +1,2 @@
-![](<a href="http://pl.tinypic.com?ref=2po6tk1" target="_blank"><img src="http://i64.tinypic.com/2po6tk1.jpg" border="0" alt="Image and video hosting by TinyPic"></a>)
+![](<http://i64.tinypic.com/2po6tk1.jpg)
+![](https://drive.google.com/file/d/0B6OKzUQKuI2dYkF4Sk5WaDJkNjA/view?usp=sharing)
