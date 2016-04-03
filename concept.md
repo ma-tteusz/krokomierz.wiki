@@ -1,1 +1,1 @@
-![](http://i64.tinypic.com/2po6tk1.jpg)
+![](<a href="http://pl.tinypic.com?ref=2po6tk1" target="_blank"><img src="http://i64.tinypic.com/2po6tk1.jpg" border="0" alt="Image and video hosting by TinyPic"></a>)
