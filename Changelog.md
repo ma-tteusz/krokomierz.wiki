@@ -6,3 +6,4 @@
 **v1.1**
 * Dodano ekran starowy
 * Dodano lokalizację do map
+* Zmiana ikony aplikacji
