@@ -9,8 +9,8 @@
 * Zmiana ikony aplikacji
 
 **v1.2**
-* Przelicznik kalorii
-* Przelicznik kroków w zależności od wagi ciała
+* Przelicznik kalorii w zależności od wagi ciała
+* Przelicznik kroków w zależności od wzrostu
 * Zapis przebytych kroków
 
 **v1.3** **_beta_**
