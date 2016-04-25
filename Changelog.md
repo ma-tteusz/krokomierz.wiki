@@ -3,7 +3,7 @@
 * Dodano zakładkę menu - Lista Aktywności
 * Dodano zakładkę meunu - Wykres Aktywności
 
-**v1.1** _alpha_
+**v1.1** **_alpha_**
 * Dodano ekran starowy
 * Dodano lokalizację do map
 * Zmiana ikony aplikacji
@@ -13,4 +13,5 @@
 * Przelicznik kroków w zależności od wzrostu
 * Zapis przebytych kroków
 
-**v1.3** _beta_
+**v1.3** **_beta_**
+* 
