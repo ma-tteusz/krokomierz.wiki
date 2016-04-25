@@ -10,7 +10,7 @@
 
 **v1.2**
 * Przelicznik kalorii
-* Przelicznik kroków w zależności od wzrostu
+* Przelicznik kroków w zależności od wagi ciała
 * Zapis przebytych kroków
 
 **v1.3** **_beta_**
