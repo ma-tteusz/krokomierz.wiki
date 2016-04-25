@@ -1,5 +1,5 @@
-* Mateusz Frąk - koncept, szkielet aplikacji, oprawa graficzna
+* Mateusz Frąk - szkielet aplikacji, logo aplikacji, przelicznik na kalorie
 
-* Michał Romanowski - katalogowanie, oprawa graficzna
+* Michał Romanowski - gps tracking - śledzenie pozycji, baza danych, testy praktyczne aplikacji
 
-* Tomasz Mirosz - interakcje przycisków i opcji edycji, optymalizacja 
+* Tomasz Mirosz - koncept, interakcje przycisków i opcji edycji, optymalizacja 
