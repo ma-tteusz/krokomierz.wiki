@@ -9,6 +9,7 @@
 * Zmiana ikony aplikacji
 
 **v1.2** (26.04.2016)
+* Zmiana rodzaju widoku mapy
 * Przelicznik kroków w zależności od wzrostu
 * Zapis przebytych kroków
 * Okno definicji wzrostu i wagi użytkownika
