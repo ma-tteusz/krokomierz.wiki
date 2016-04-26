@@ -11,7 +11,7 @@
 **v1.2**
 * Przelicznik kroków w zależności od wzrostu
 * Zapis przebytych kroków
-* Okno definicji wzrostu i wagi urzytkownika
+* Okno definicji wzrostu i wagi użytkownika
 
 **v1.3** **_beta_**
 * 
