@@ -9,9 +9,9 @@
 * Zmiana ikony aplikacji
 
 **v1.2**
-* Przelicznik kalorii w zależności od wagi ciała
 * Przelicznik kroków w zależności od wzrostu
 * Zapis przebytych kroków
+* Okno definicji wzrostu i wagi urzytkownika
 
 **v1.3** **_beta_**
 * 
