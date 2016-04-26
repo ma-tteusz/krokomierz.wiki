@@ -8,7 +8,7 @@
 * Dodano lokalizację do map
 * Zmiana ikony aplikacji
 
-**v1.2**
+**v1.2** (26.04.2016)
 * Przelicznik kroków w zależności od wzrostu
 * Zapis przebytych kroków
 * Okno definicji wzrostu i wagi użytkownika
