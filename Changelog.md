@@ -15,4 +15,7 @@
 * Okno definicji wzrostu i wagi użytkownika
 
 **v1.3** **_beta_**
-* 
+* Przelicznik spalonych kalorii w zależności od wzrostu i wagi
+* Zapis przebytych kroków wraz z datą i własną adnotacją
+* Dodanie potwierdzenia zapisu aktywności
+* Zmiana wyglądu aplikacji
