@@ -14,8 +14,11 @@
 * Zapis przebytych kroków
 * Okno definicji wzrostu i wagi użytkownika
 
-**v1.3** **_beta_** (16.05.2016)
+**v1.3**  (16.05.2016)
 * Przelicznik spalonych kalorii w zależności od wzrostu i wagi
 * Zapis przebytych kroków wraz z datą i własną adnotacją
+
+**v2.0** **_beta_** (17.05.2016)
 * Dodanie potwierdzenia zapisu aktywności
+* Dodanie potwierdzenia zerowania aktywności
 * Zmiana wyglądu aplikacji
